@@ -1,0 +1,14 @@
+<?php
+$nome = $_POST['nome'];
+$email = $_POST['email'];
+$senha = $_POST['senha'];
+$confirmar_senha = $_POST['confirma'];
+$celular = $_POST['celular'];
+$setor = $_POST['cargo'];
+
+print_r($nome);
+
+include 'conexao.php';
+
+$insert = "INSERT INTO tb_user VALUES (NULL, '$nome', '$email', '$senha', '$celular', '$setor')";
+?>
